@@ -1,8 +1,8 @@
 # SORCE Collective
 
-**Supportive Organic Reflexive Community/Creative Empowerment**
+**Society Of Research Creation Entanglements**
 
-A research-creation collective based at T'karonto Metropolitan University and York University, moving theory into praxis through creative, iterative, horizontal, community activity.
+A research-creation collective based at Tkarón:to Metropolitan University and York University, moving theory into praxis through creative, iterative, horizontal, community activity.
 
 **Live site:** [iowyth.github.io/sorce](https://iowyth.github.io/sorce/)
 
@@ -10,13 +10,13 @@ A research-creation collective based at T'karonto Metropolitan University and Yo
 
 ## What We Do
 
-SORCE hosts community events — gatherings, workshops, skill-sharing sessions — that support creative engagement within university contexts and beyond. We create spaces for emerging research methodologies, highlight member contributions, and foster collaboration between academic departments and broader communities.
+SORCE hosts community events — gatherings, workshops, skill-sharing sessions — to support creative exploration connecting universities with their community contexts. We create spaces for emerging research methodologies by highlighting member contributions and foster collaboration between academic departments and broader range of artistic practitioners.
 
-We embrace diverse perspectives and work to build connections among marginalized communities and their allies through what scholars call *transverse politics*.
+We embrace multiple perspectives and work to build connections among marginalized communities and their allies through a *transverse politics* allowing for us to retain our alliances while building coalitions across different communities, classes, and systems of belief.
 
 ## How We Work
 
-SORCE operates on a **horizontal model** where members maintain semi-autonomous roles while engaging in mutual support. Participation is flexible — involvement can range from observation to leadership, and we welcome masters students, doctoral candidates, artists, and community allies.
+SORCE operates on a **horizontal model** where members maintain semi-autonomous roles while engaging in mutual support and resource exchange. Participation is flexible. Involvement can range from observation to leadership, and we welcome masters students, doctoral candidates, artists, and community allies.
 
 ---
 
