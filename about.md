@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-**SORCE** — Supportive Organic Reflexive Community/Creative Empowerment — is a research-creation collective based at T'karonto Metropolitan University and York University.
+**SORCE** — Society Of Research Creation Entanglements — is a research-creation collective based at Tkarón:to Metropolitan University and York University.
 
 We work through open-ended, creative, empowering methods for pursuing justice and structural change, mixing deep philosophical work with grounded solutions through community activity.
 
@@ -16,8 +16,8 @@ SORCE hosts events, workshops, skill shares, and gatherings to:
 
 - **Support** creative engagement within university contexts and beyond
 - **Discuss** emerging research methodologies and ethical considerations
-- **Showcase** member talent and creative work
-- **Foster** liberation opportunities connecting universities with broader communities
+- **Showcase** talent, creative work, shared vision
+- **Foster** liberation opportunities connecting people in life
 
 We embrace diverse perspectives and work to build connections among marginalized communities and their allies through what scholars call *transverse politics*.
 
