@@ -37,19 +37,6 @@ You are asked to choose three topics: 1) the major general, 2) the major specifi
 - Networking with other students and reading their comprehensive lists can give you insight into how others are approaching the task
 - Program administrators will also share past comprehensive lists, if asked
 
-### AI Prompts
-
-Try: "Can you give me a survey of the major thinkers in (subject area), including their major theoretical focus, including a historical breakdown of different movements within this discipline, complete with an overview of critiques to this discipline and method, including responses to these critiques?"
-
-**AI Sites:**
-- [ChatGPT](https://chat.openai.com)
-- [Claude AI](https://claude.ai)
-- [Gemini AI](https://gemini.google.com)
-
-**AI Tools of Interest:**
-- [SciSpace](https://typeset.io/)
-- [Elicit](https://elicit.org/)
-
 ## Choosing Your Questions
 
 In the ComCult program, the examination questions are developed in collaboration with your supervisor and committee, agreed upon, and then formally submitted for approval along with your comprehensive bibliographies.
