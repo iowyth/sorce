@@ -135,7 +135,6 @@ Resources for documentation, collaboration, and sharing art-research:
 - **GitHub** — Version control and collaboration for text-based projects
 - **Are.na** — Visual bookmarking and research curation
 - **Zotero** — Reference management
--
 - **Protocols.io** - Process mapping
 - **OverLeaf** - Technical writing and collaboration
 
