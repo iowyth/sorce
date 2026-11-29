@@ -114,14 +114,30 @@ A bibliography of key texts on practice-based research, artistic inquiry, and cr
 
 ---
 
-## Tools & Platforms
+## Platforms, Tools, and Projects
+
+Other Research-Creation Groups:
+
+- [Hexagram](https://hexagram.ca/en/what-is-research-creation/)
+- [research-creation + social justice colaboratory](http://www.researchcreation.ca/home)
+- [Concordia Fine Arts](https://www.concordia.ca/finearts/performance/research.html)
+- [Designing for Sustainable Change](https://ecuad.ca/research/centres-labs/desis-lab/)
+- [Resourceful Resilient Communities](https://recoms.eu/method)
+- [Co-Creative Methods Navigator](https://ccmethodsselector.lovable.app)
+
+Resources for Connected Thinking
+
+- [Connected Papers](https://www.connectedpapers.com) - visual diagrams of linked papers
+- [MIRO](https://miro.com) - Visual mapping + diagramming
 
 Resources for documentation, collaboration, and sharing art-research:
 
 - **GitHub** — Version control and collaboration for text-based projects
 - **Are.na** — Visual bookmarking and research curation
-- **Notion** — Collaborative documentation
 - **Zotero** — Reference management
+-
+- **Protocols.io** - Process mapping
+- **OverLeaf** - Technical writing and collaboration
 
 ---
 
